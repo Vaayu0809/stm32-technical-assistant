@@ -1,0 +1,33 @@
+
+env/
+venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example
+
+chroma_db/
+chroma_db_backup/
+
+node_modules/
+.next/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local and experimental files
+/test2.py
+/package.json
+/package-lock.json
+
+# Editor/AI assistant instructions and generated README
+/frontend/AGENTS.md
+/frontend/CLAUDE.md
+/frontend/README.md
+
+# Technical documentation PDFs (kept locally)
+data/datasheets/
